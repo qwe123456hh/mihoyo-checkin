@@ -1318,5 +1318,38 @@
   "day": 24,
   "award": "信用点×8000",
   "signed_now": false
+ },
+ {
+  "date": "2026-12-25",
+  "account": "账号1·473****48",
+  "game": "崩坏：星穹铁道",
+  "nick": "芜",
+  "uid": "174****99",
+  "ok": true,
+  "day": 25,
+  "award": "一次性动力臂×1",
+  "signed_now": true
+ },
+ {
+  "date": "2026-12-25",
+  "account": "账号2·373****25",
+  "game": "原神",
+  "nick": "天***",
+  "uid": "271****38",
+  "ok": true,
+  "day": 25,
+  "award": "大英雄的经验×3",
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-25",
+  "account": "账号2·373****25",
+  "game": "崩坏：星穹铁道",
+  "nick": "克***",
+  "uid": "116****23",
+  "ok": true,
+  "day": 25,
+  "award": "一次性动力臂×1",
+  "signed_now": false
  }
 ]
