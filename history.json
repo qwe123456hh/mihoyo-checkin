@@ -1351,5 +1351,27 @@
   "day": 25,
   "award": "一次性动力臂×1",
   "signed_now": false
+ },
+ {
+  "date": "2026-12-26",
+  "account": "账号2·373****25",
+  "game": "原神",
+  "nick": "天***",
+  "uid": "271****38",
+  "ok": true,
+  "day": 26,
+  "award": "杏仁豆腐×3",
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-26",
+  "account": "账号2·373****25",
+  "game": "崩坏：星穹铁道",
+  "nick": "克***",
+  "uid": "116****23",
+  "ok": true,
+  "day": 26,
+  "award": "提纯以太×2",
+  "signed_now": false
  }
 ]
