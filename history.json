@@ -1395,5 +1395,27 @@
   "day": 27,
   "award": "遗失晶块×2",
   "signed_now": false
+ },
+ {
+  "date": "2026-12-28",
+  "account": "账号2·373****25",
+  "game": "原神",
+  "nick": "天***",
+  "uid": "271****38",
+  "ok": true,
+  "day": 28,
+  "award": "大英雄的经验×3",
+  "signed_now": false
+ },
+ {
+  "date": "2026-12-28",
+  "account": "账号2·373****25",
+  "game": "崩坏：星穹铁道",
+  "nick": "克***",
+  "uid": "116****23",
+  "ok": true,
+  "day": 28,
+  "award": "漫游指南×3",
+  "signed_now": false
  }
 ]
